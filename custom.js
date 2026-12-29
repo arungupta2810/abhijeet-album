@@ -5,7 +5,7 @@
   let touchY=0;
   let toastTimer;
   const pad=n=>String(n).padStart(2,'0');
-  const imagePath=n=>`images/${pad(n)}.jpg`;
+  const imagePath=n=>`${pad(n)}.jpg`;
 
   for(let i=0;i<total;i++){
     const $slide=$('<div>',{class:'slide','data-index':i,'aria-hidden':'true'});
