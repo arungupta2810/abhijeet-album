@@ -1,0 +1,29 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10100f">
+  <title>Image Slider</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="slider-screen" aria-label="Image slider">
+    <div class="slider-track" id="sliderTrack" aria-live="polite"></div>
+    <div class="slider-controls">
+      <button class="slider-button" id="previousButton" type="button" aria-label="Previous image">&#8592;</button>
+      <button class="slider-button" id="nextButton" type="button" aria-label="Next image">&#8594;</button>
+      <button class="share-button" id="shareButton" type="button" aria-label="Share current image" title="Share image">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3m0 0L7.5 7.5M12 3l4.5 4.5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>
+        <span>SHARE</span>
+      </button>
+    </div>
+    <div class="slide-count" id="slideCount">01 / 62</div>
+    <div class="share-toast" id="shareToast" role="status">Image link copied</div>
+  </main>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="custom.js"></script>
+</body>
+</html>
